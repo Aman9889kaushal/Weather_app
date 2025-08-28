@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Now</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="weather-card">
+    <h2>🌤️ Weather Now</h2>
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Enter city (e.g. Delhi)">
+      <button onclick="getWeatherByCity()">Search</button>
+      <button onclick="getWeatherByGPS()">Use GPS</button>
+    </div>
+    <div id="weatherResult" class="result-box">
+      Enter a city or use GPS to see weather 🌍
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
